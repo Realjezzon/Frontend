@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floodify</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Miniver&family=Poppins:wght@100;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div>
+        <center>
+          <div class="top-content">
+            <img src="logo.jpg" alt="floodifylogo" class="floodify-logo">
+             <h1 class="floodify-title">Create Floodify Creator Account</h1>
+             <p class="register-creator">Register as a creator to get started</p>
+           </div>
+           
+        
+        <div class="container">
+           
+            <h1 class="creator-account">Create a Creator Account</h1>
+           <p class="enter-details">Enter your details to register as a creator</p>
+          
+           <div id="signupDiv">
+           <p class="email">Email</p>
+           <input type="email" id="email" placeholder="Enter your email" class="email-box" required>
+           </div>
+           <div>
+            
+            <p class="password">Password</p>
+            <input type="password" id="password" placeholder="Enter your password" class="password-box" required>
+          </div>
+          
+          <div>
+            <p class="confirm-password">Confirm Password</p>
+            <input type="password" id="confirmPassword" placeholder="Confirm your password" class="confirmpass-box" required>
+          </div>
+           
+          <div>
+           <p class="referral-code">Referral Code (optional)</p>
+           <input type="text" class="referral-box" placeholder="Enter referral code">
+          </div>
+
+          <p>
+            <button class="button" id="signupBtn">Create Creator Account</button>
+          </p>
+          <p class="already-account">
+            Already have an account?<a href="#" class="signin">Sign in here</a>
+          </p>
+           </div>
+           </div>
+        <br>
+        <center>
+          <div class="copy-right">
+            <p>Protected by enterprise-grade security</p>
+        </div>
+        </center>
+        </center>
+        
+    </div>
+    <script>
+    // Make sure the DOM is ready before running code
+    document.addEventListener("DOMContentLoaded", function() {
+      const signupButton = document.getElementById("signupBtn");
+
+      signupButton.addEventListener("click", function() {
+        const email = document.getElementById("email").value.trim();
+        const password = document.getElementById("password").value;
+        const confirmPassword = document.getElementById("confirmPassword").value;
+
+        // Validate email
+        if (email === "") {
+          alert("Please enter your email.");
+          return;
+        }
+
+        // Validate email format
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(email)) {
+          alert("Please enter a valid email address.");
+          return;
+        }
+
+        // Validate password match
+        if (password === "" || confirmPassword === "") {
+          alert("Please enter and confirm your password.");
+          return;
+        }
+
+        if (password !== confirmPassword) {
+          alert("Passwords do not match. Please try again.");
+          return;
+        }
+
+        // All good — show success message
+        alert("Creator Account successfully created");
+
+        // Redirect to sign-in page
+        window.location.href = "signin.html";
+      });
+    });
+  </script>
+</body>
+
+</html>

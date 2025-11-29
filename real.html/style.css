@@ -1,0 +1,221 @@
+*{
+    margin: 2px;
+    padding: 8px;
+    padding-top: 0.5px;
+    background: white;
+}
+
+.top-content{
+margin-top: 1px;
+border: solid none;
+height: 230px;
+width: 380px;
+
+}
+
+.floodify-logo{
+margin-top: 2px;
+width: 56px;
+height: 82px;
+}
+
+.floodify-title{
+    font-size: 25px;
+    font-family: sans-serif;
+    color: #111827;
+    height: 32px;
+    width: 384px;
+}
+.register-creator{
+    font-size: 16px;
+    color: #4B5563;
+    font-family: sans-serif;
+}
+
+.container{
+    border: solid #eff1f3;
+    width: 350px;
+    height: 455px;
+    border-radius: 15px;
+    background: #FFFFFF 0.01px;
+    margin-top: 0px;
+    border-width: 2px;
+}
+.container .creator-account{
+    font-size: 25px;
+    font-family: sans-serif;
+    color: #111827;
+}
+.container .enter-details{
+    font-size: 14px;
+    color: #4B5563;
+    font-family: sans-serif;
+    margin-top: 2px;
+}
+.container .email{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: normal;
+    text-align: left;
+    margin-left: 3px;
+    text-decoration: none;
+    font-weight: normal;
+    padding-left: 2px;
+    color: #111827;
+    width: 300px;
+    height: 14px;
+}
+
+.container .email-box{
+    width: 290px;
+    height: 26px;
+    color: black;
+    align-items: center;
+    display: flex;
+    text-decoration: none;
+    padding: 4px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: lighter;
+    font-size: 16px;
+    border-color: solid grey;
+    border-width: 0.1px;
+    
+}
+  
+.container .password{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: normal;
+    text-align: left;
+    margin-left: 3px;
+    text-decoration: none;
+    font-weight: normal;
+    padding-left: 2px;
+    color: #111827;
+    width: 300px;
+    height: 14px;
+}
+
+.container .password-box{
+    width: 290px;
+    height: 26px;
+    color: black;
+    align-items: center;
+    display: flex;
+    text-decoration: none;
+    padding: 4px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: lighter;
+    font-size: 16px;
+    border-color: solid grey;
+    border-width: 0.1px;
+}
+
+.container .confirm-password{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: normal;
+    text-align: left;
+    margin-left: 3px;
+    text-decoration: none;
+    font-weight: normal;
+    padding-left: 2px;
+    color: #111827;
+    width: 300px;
+    height: 14px;
+}
+
+.container .confirmpass-box{
+    width: 290px;
+    height: 26px;
+    color: black;
+    align-items: center;
+    display: flex;
+    text-decoration: none;
+    padding: 4px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: lighter;
+    font-size: 16px;
+    border-color: solid grey;
+    border-width: 0.1px;
+}
+
+.container .referral-code{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: normal;
+    text-align: left;
+    margin-left: 3px;
+    text-decoration: none;
+    font-weight: normal;
+    padding-left: 2px;
+    color: #111827;
+    width: 300px;
+    height: 14px;
+}
+
+.container .referral-box{
+    width: 290px;
+    height: 26px;
+    color: black;
+    align-items: center;
+    display: flex;
+    text-decoration: none;
+    padding: 4px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: lighter;
+    font-size: 16px;
+    border-color: solid grey;
+    border-width: 0.1px;
+}
+   
+.container .button{
+    width: 300px;
+    height: 35px;
+    border-radius: 6px;
+    color: white;
+    background: black;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 4px;
+    cursor: pointer;
+}
+
+.container .button:hover{
+   background: green;
+   color: indigo;
+}
+
+.container .button:active{
+    background: purple;
+    color: black;
+}
+
+.container .already-account{
+    font-size: 14px;
+    color: #4B5563;
+    font-family: sans-serif;
+    margin-top: 4px;
+    margin-bottom: 3px;
+    padding-bottom: 4px;
+}
+
+.container .already-account .signin{
+    text-decoration: none;
+    color: rgb(47, 45, 45);
+    font-size: 14px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+
+}
+.container .already-account .signin:hover{
+    text-decoration: underline;
+}
+
+.copy-right{
+    font-size: 14px;
+    color: #4B5563;
+    font-family: sans-serif;
+    margin-top: 4px;
+}

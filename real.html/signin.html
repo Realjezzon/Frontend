@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sign in</title>
+    <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+    <div>
+        <center>
+          <div class="top-content">
+             <img src="logo.jpg" alt="floodifylogo" class="floodify-logo">
+             <h1 class="floodify-title">Floodify Creator</h1>
+             <p class="signin-creator">Sign in to access your creator account</p>
+           </div>
+           
+        
+           <div class="container">
+           
+                <h1 class="creator-account">Creator Login</h1>
+                <p class="enter-details">Enter your details to continue</p>
+          
+               <div>
+               <p class="email">Email</p>
+               <input type="email" class="email-box" required>
+              </div>
+             <div>
+             <p class="password">Password
+              <a href="#" class="forgot-password">Forgot password?</a>
+             </p>
+             <input type="password" class="password-box" required>
+             </div>
+             <div>
+          
+             <p>
+             <button class="button" id="signinBtn">Sign In</button>
+             </p>
+             <p class="already-account">
+             Don't have an account?
+             </p>
+             <p>
+             <button class="signup-button" id="signupBtn">Sign Up</button>
+             </p>
+             </div>
+             <br>
+        
+        </center>
+        <center>
+         <div class="copy-right">
+           <p>Protected by enterprise-grade security</p>
+         </div>
+        </center>
+    </div>
+  
+  <script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const signupButton = document.getElementById("signupBtn");
+
+    signupButton.addEventListener("click", function() {
+      // Redirect to index.html
+      window.location.href = "index.html";
+    });
+  });
+</script>
+
+
+</body>
+</html>

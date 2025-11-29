@@ -1,0 +1,13 @@
+*{
+    border: blue;
+    background: white;
+}
+
+.container{
+    border-color: rgb(55, 36, 163);
+   
+}
+
+.container .title-text{
+    color: black;
+}
